@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0615/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0615/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說宿命智陀羅尼經
+  identifiers:
+    krp: KR6j0615
+    cbeta: T21n1383
+    cbeta_old_id: T21n1383
+    authorityid: CA0002861
+    json_key: T1383
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1383.xml
+    old_id: T21n1383
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0615_000-T.yaml, hash: 'sha256:99d34bfab102ee11427f95360680b0a99469ec787cf266672de2a71c7b732c0d'}
+  - {seq: 1, filename: KR6j0615_001-T.yaml, hash: 'sha256:56fc5b217038df2ab2501eb8d9ab10a88f3b5848d3da6a57d6416aed62c06646'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0615_000-T.markers.yaml, hash: 'sha256:13a40c247452aab7e55cb693472c5b13769573926a45b705dd179c852e5e8122'}
+  - {seq: 1, role: markers, filename: assets/KR6j0615_001-T.markers.yaml, hash: 'sha256:3014d51a979f6dd7b678cf7d0a1b4b336889e69e96644d2f7fc0f120b7706403'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0615_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 250
+  label: 佛說宿命智陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:8fd5611119726c04b73c9d25c8debfb284fc1a0372f0d658f334b5c4ea9e9eaa
