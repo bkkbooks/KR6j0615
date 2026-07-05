@@ -15,16 +15,25 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 宋, label: 宋, source_xml_id: wit1}
-- {short: 元, label: 元, source_xml_id: wit2}
-- {short: 明, label: 明, source_xml_id: wit3}
-- {short: 大, label: 大, source_xml_id: wit.orig}
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
 assets:
   parts:
   - {seq: 0, filename: KR6j0615_000.yaml, hash: 'sha256:99d34bfab102ee11427f95360680b0a99469ec787cf266672de2a71c7b732c0d'}
-  - {seq: 1, filename: KR6j0615_001.yaml, hash: 'sha256:0709044a54c05e7c69a2e3f3191780140e0fb1e734ea478d7a85ca0cbf8d2e10'}
+  - {seq: 1, filename: KR6j0615_001.yaml, hash: 'sha256:56fc5b217038df2ab2501eb8d9ab10a88f3b5848d3da6a57d6416aed62c06646'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0615_001.markers.yaml, hash: 'sha256:848555a9d496496bcf772ea33f3b30faaf438a7701cce1c15eff420b95ef62fe'}
+  - {seq: 0, role: markers, filename: assets/KR6j0615_000.markers.yaml, hash: 'sha256:26b2e44750fff5a05a46bea087d618a63d0a570eae775e402c665ed84efe7686'}
+  - {seq: 1, role: markers, filename: assets/KR6j0615_001.markers.yaml, hash: 'sha256:5645cf3f52720a84b0a37814ca21c30118fe495477c90b10fca08b6274978c82'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +45,4 @@ table_of_contents:
   label: 佛說宿命智陀羅尼經
   type: juan
   level: 1
-hash: sha256:ca52a0649ff845cfdf542771c40dc2160530db50c54d96a4fa5e25f9b6cd5989
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e2f1c2bdd2332a2414a1f6aa2a20012fb5f76b0c9bb8bc93490c20a2984e121d

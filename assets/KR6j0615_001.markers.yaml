@@ -17,7 +17,6 @@ markers:
   - {type: punctuation, offset: 32, content: 「, id: KR6j0615_T_001-bkkpn2}
   - {type: punctuation, offset: 40, content: 。, id: KR6j0615_T_001-bkkpn3}
   - {type: line-break, offset: 41, content: '', id: KR6j0615_T_001-0904b08, ed: T, 'n': 0904b08}
-  - {type: substitution, offset: 42, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 49, content: ，, id: KR6j0615_T_001-bkkpn4}
   - {type: variant, offset: 50, length: 1, content: 志, 元: 至, 明: 至}
   - {type: punctuation, offset: 55, content: ，, id: KR6j0615_T_001-bkkpn5}
@@ -119,7 +118,6 @@ markers:
   - {type: xml-element, offset: 206, content: '', id: pT21p0904b1201_end, name: p, role: close, attrs: {'cb:type': dharani, 'xml:id': pT21p0904b1201}}
   - {type: line-break, offset: 206, content: '', id: KR6j0615_T_001-0904b18, ed: T, 'n': 0904b18}
   - {type: xml-element, offset: 206, content: '', id: pT21p0904b1801, name: p, role: open, attrs: {'xml:id': pT21p0904b1801}}
-  - {type: substitution, offset: 216, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: line-break, offset: 223, content: '', id: KR6j0615_T_001-0904b19, ed: T, 'n': 0904b19}
   - {type: punctuation, offset: 226, content: ，, id: KR6j0615_T_001-bkkpn14}
   - {type: punctuation, offset: 230, content: ，, id: KR6j0615_T_001-bkkpn15}
@@ -176,4 +174,4 @@ markers:
   - {type: punctuation, offset: 250, content: 􄚩, id: KR6j0615_T_001-bkkpn57}
   - {type: xml-element, offset: 250, content: '', id: pT21p0904b2301_end, name: p, role: close, attrs: {'xml:lang': sa-Sidd, 'cb:type': dharani, 'xml:id': pT21p0904b2301}}
   back: []
-hash: sha256:848555a9d496496bcf772ea33f3b30faaf438a7701cce1c15eff420b95ef62fe
+hash: sha256:5645cf3f52720a84b0a37814ca21c30118fe495477c90b10fca08b6274978c82
