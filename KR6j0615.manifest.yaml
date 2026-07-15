@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0615/v1
 canonical_location: https://kanripo.org/bkk/KR6j0615/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說宿命智陀羅尼經
   identifiers:
@@ -30,10 +30,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0615_000.yaml, hash: 'sha256:99d34bfab102ee11427f95360680b0a99469ec787cf266672de2a71c7b732c0d'}
-  - {seq: 1, filename: KR6j0615_001.yaml, hash: 'sha256:56fc5b217038df2ab2501eb8d9ab10a88f3b5848d3da6a57d6416aed62c06646'}
+  - {seq: 1, filename: KR6j0615_001.yaml, hash: 'sha256:2ddeb20eafdfe73c3399736c48ba4751043dec89f629d2f6b9baf6ec183f2f35'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0615_000.markers.yaml, hash: 'sha256:26b2e44750fff5a05a46bea087d618a63d0a570eae775e402c665ed84efe7686'}
-  - {seq: 1, role: markers, filename: assets/KR6j0615_001.markers.yaml, hash: 'sha256:5645cf3f52720a84b0a37814ca21c30118fe495477c90b10fca08b6274978c82'}
+  - {seq: 1, role: markers, filename: assets/KR6j0615_001.markers.yaml, hash: 'sha256:ab9651848ca3fff99ff29fac8e2deb5c262465a4cec478e25b604fd8e9127026'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,4 +45,7 @@ table_of_contents:
   label: 佛說宿命智陀羅尼經
   type: juan
   level: 1
-hash: sha256:e2f1c2bdd2332a2414a1f6aa2a20012fb5f76b0c9bb8bc93490c20a2984e121d
+hash: sha256:ddf2f975f5681b0aadb88f642fcba37ecb725264e56e45d5d5ab88589f940e75
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
